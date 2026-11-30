@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Katalytic Konsulting Inc. is a Canadian data, AI and software consulting company helping businesses turn data into action and measure the impact.">
+  <meta name="theme-color" content="#faf9f6">
+  <title>Katalytic Konsulting Inc. | Data, AI & Software Consulting</title>
+  <style>
+    :root { color-scheme: light; --bg:#faf9f6; --ink:#171717; --muted:#555550; --line:#d9d8d2; --width:1040px; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--bg); color:var(--ink); font-family:Arial, Helvetica, sans-serif; -webkit-font-smoothing:antialiased; }
+    a { color:inherit; }
+    .wrap { width:min(var(--width), calc(100% - 64px)); margin-inline:auto; }
+    header { padding:34px 0 26px; border-bottom:1px solid var(--line); }
+    .header-inner { display:flex; align-items:center; justify-content:space-between; gap:24px; }
+    .brand { display:flex; align-items:center; gap:13px; }
+    .mark { width:39px; height:39px; flex:none; display:grid; place-items:center; background:var(--ink); color:white; font-size:17px; font-weight:700; letter-spacing:-2px; padding-right:2px; }
+    .wordmark { font-weight:700; font-size:14px; letter-spacing:.04em; line-height:1.25; }
+    .wordmark span { display:block; font-size:10px; letter-spacing:.16em; margin-top:3px; }
+    .header-note,.eyebrow { color:var(--muted); font-size:11px; text-transform:uppercase; letter-spacing:.15em; font-weight:700; }
+    .hero { padding:clamp(72px, 11vw, 132px) 0 76px; }
+    .eyebrow { margin:0 0 23px; }
+    h1 { max-width:970px; margin:0; font-size:clamp(42px, 7.5vw, 86px); line-height:1.04; letter-spacing:-.065em; font-weight:700; }
+    h1 span { display:block; color:var(--muted); }
+    .intro { max-width:650px; margin:30px 0 0; font-size:clamp(17px, 2.1vw, 20px); line-height:1.65; color:var(--muted); }
+    .cta { display:inline-flex; align-items:center; gap:26px; margin-top:32px; padding:16px 22px; min-height:52px; background:var(--ink); color:white; font-size:14px; font-weight:700; text-decoration:none; transition:background .15s; }
+    .cta:hover { background:#424242; }
+    .cta:focus-visible { outline:3px solid #555; outline-offset:4px; }
+    .cta svg { flex:none; }
+    .services { border-top:1px solid var(--line); padding:34px 0 54px; }
+    .services h2, .approach h2 { margin:0 0 26px; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); }
+    .service-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:32px; }
+    .service { border-left:1px solid var(--line); padding-left:20px; }
+    .service h3 { margin:0 0 10px; font-size:20px; letter-spacing:-.035em; }
+    .service p { margin:0; font-size:15px; line-height:1.65; color:var(--muted); }
+    .approach { padding:30px 0 45px; border-top:1px solid var(--line); }
+    .steps { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); }
+    .steps li { padding:5px 12px 5px 0; display:flex; align-items:center; justify-content:space-between; gap:8px; font-size:clamp(14px,2vw,20px); font-weight:700; letter-spacing:-.035em; }
+    .steps li:not(:last-child)::after { content:'→'; font-weight:400; color:var(--muted); }
+    .approach p { margin:16px 0 0; font-size:15px; color:var(--muted); line-height:1.6; }
+    footer { border-top:1px solid var(--line); padding:23px 0 32px; font-size:12px; line-height:1.6; color:var(--muted); }
+    .footer-inner { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+    @media(max-width:640px) {
+      .wrap { width:calc(100% - 40px); }
+      header { padding:22px 0; }
+      .header-note { display:none; }
+      .hero { padding:64px 0 55px; }
+      h1 { font-size:clamp(38px,10vw,58px); }
+      .intro { margin-top:22px; }
+      .service-grid { grid-template-columns:1fr; gap:25px; }
+      .services { padding-bottom:35px; }
+      .steps { display:flex; flex-wrap:wrap; gap:8px 10px; }
+      .steps li { padding:3px 0; gap:10px; }
+      .approach { padding-bottom:32px; }
+    }
+    @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .cta { transition:none; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap header-inner">
+      <div class="brand">
+        <div class="mark" aria-hidden="true">KK</div>
+        <div class="wordmark">KATALYTIC<span>KONSULTING INC.</span></div>
+      </div>
+      <div class="header-note">Data · AI · Software</div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="eyebrow">Business & technology consulting</p>
+      <h1 id="hero-title">Turn data into action.<span>Prove the impact with KPIs.</span></h1>
+      <p class="intro">We help businesses connect fragmented data, automate manual workflows and build intelligent software that drives measurable business outcomes.</p>
+      <!-- Replace the email in this mailto link when your domain mailbox is ready. -->
+      <a class="cta" href="mailto:katalytickonsulting@gmail.com?subject=Business%20Inquiry%20-%20Katalytic%20Konsulting">Reach us via email <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+    </section>
+    <section class="services" aria-labelledby="services-title">
+      <h2 id="services-title">What we do</h2>
+      <div class="service-grid">
+        <article class="service"><h3>Data &amp; Analytics</h3><p>Reliable data platforms, automated pipelines and trusted reporting that help teams make better decisions.</p></article>
+        <article class="service"><h3>AI &amp; Automation</h3><p>Practical AI solutions and intelligent workflows that reduce manual effort and improve operational efficiency.</p></article>
+        <article class="service"><h3>Software Engineering</h3><p>Custom applications, APIs and cloud integrations built around real business needs.</p></article>
+      </div>
+    </section>
+    <section class="approach" aria-labelledby="approach-title">
+      <h2 id="approach-title">Our data-to-value framework</h2>
+      <ol class="steps"><li>Collect</li><li>Connect</li><li>Understand</li><li>Act</li><li>Prove</li></ol>
+      <p>Start with a business problem. Build the right solution. Measure the results.</p>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© 2026 Katalytic Konsulting Inc.</span><span>Incorporated in Ontario, Canada.</span></div></footer>
+</body>
+</html>
